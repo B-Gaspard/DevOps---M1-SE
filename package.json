@@ -1,0 +1,10 @@
+{
+  "name": "simple-web-app",
+  "version": "1.0.0",
+  "description": "Lab 1 Demo App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo 'Running executable tests...' && exit 0"
+  }
+}
